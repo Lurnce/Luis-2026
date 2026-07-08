@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aula de Arrays e Matrizes</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Aula de Arrays e Matrizes</h1>
+        <p>Entenda estruturas de dados de forma visual e interativa</p>
+    </header>
+
+    <main class="container">
+        <section class="card">
+            <h2>Minha lista de Frutas Interativas</h2>
+            <p>Clique em qualquer fruta para destacá-la e ver seu índice!</p>
+            <div id="lista-frutas" class="container-visual"></div>
+            <p id="fruta-selecionada" class="feedback-texto"></p>
+        </section>
+
+        <section id="secao-array" class="card">
+            <h2>O que é um Array?</h2>
+            <p>Um array (ou vetor) é uma estrutura de dados <strong>unidimensional</strong>. Ele armazena uma sequência de itens em posições numeradas (índices), começando do 0.</p>
+            
+            <div class="controles">
+                <input type="text" id="busca-fruta" placeholder="Digite o nome da fruta..." style="width: 200px;">
+                <button onclick="buscarNoArray()">Buscar Item</button>
+            </div>
+            <p id="resultado-dinamico" class="resultado-box">Digite o nome de uma fruta acima para testar a busca.</p>
+        </section>
+
+        <section id="secao-matriz" class="card">
+            <h2>O que é uma Matriz?</h2>
+            <p>A matriz é um array <strong>multidimensional</strong> (linhas e colunas), semelhante a uma planilha. Clique diretamente nas células abaixo para inspecionar os valores:</p>
+            
+            <div class="table-container">
+                <table class="grade-matriz" id="tabela-matriz">
+                    <tr>
+                        <td onclick="selecionarCelula(0, 0, this)">10</td>
+                        <td onclick="selecionarCelula(0, 1, this)">20</td>
+                        <td onclick="selecionarCelula(0, 2, this)">30</td>
+                    </tr>
+                    <tr>
+                        <td onclick="selecionarCelula(1, 0, this)">40</td>
+                        <td onclick="selecionarCelula(1, 1, this)">50</td>
+                        <td onclick="selecionarCelula(1, 2, this)">60</td>
+                    </tr>
+                    <tr>
+                        <td onclick="selecionarCelula(2, 0, this)">70</td>
+                        <td onclick="selecionarCelula(2, 1, this)">80</td>
+                        <td onclick="selecionarCelula(2, 2, this)">90</td>
+                    </tr>
+                </table>
+            </div>
+
+            <p id="resultado-matriz" class="resultado-box matriz-feedback">Clique em uma célula da matriz para inspecionar.</p>
+        </section> 
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
